@@ -1,28 +1,28 @@
-[gd_scene load_steps=3 format=3 uid="uid://df6b7wkb3j4as"]
+[gd_scene format=3 uid="uid://df6b7wkb3j4as"]
 
 [ext_resource type="Script" uid="uid://dv8grno0qmrd8" path="res://scripts/maze_2d.gd" id="1_76rw7"]
 [ext_resource type="PackedScene" uid="uid://yhwurjcsf343" path="res://scenes/maze_tml.tscn" id="2_76rw7"]
 
-[node name="Maze2D-Test" type="Node2D"]
+[node name="Maze2D-Test" type="Node2D" unique_id=1554484731]
 script = ExtResource("1_76rw7")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=155797628]
 anchors_preset = -1
 offset_right = 200.0
 offset_bottom = 31.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2137579369]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1603170396]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1941451432]
 texture_filter = 1
 layout_mode = 2
 text = "Pick method: "
 
-[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=366248096]
 texture_filter = 1
 layout_mode = 2
 selected = 0
@@ -40,7 +40,7 @@ popup/item_4/id = 4
 popup/item_5/text = "Collapse"
 popup/item_5/id = 5
 
-[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=666679366]
 custom_minimum_size = Vector2(80, 0)
 layout_mode = 2
 placeholder_text = "Width"
@@ -50,7 +50,7 @@ drag_and_drop_selection_enabled = false
 autowrap_mode = 2
 text_direction = 1
 
-[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=594917741]
 custom_minimum_size = Vector2(80, 0)
 layout_mode = 2
 placeholder_text = "Height"
@@ -59,56 +59,56 @@ emoji_menu_enabled = false
 drag_and_drop_selection_enabled = false
 autowrap_mode = 2
 
-[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1264485498]
 layout_mode = 2
 text = "Generate New Maze"
 
-[node name="Button2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=53539793]
 layout_mode = 2
 text = "Generate Block Maze"
 
-[node name="Button4" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button4" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=279213623]
 layout_mode = 2
 text = "Hide BlockMaze"
 
-[node name="Button3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1001101177]
 layout_mode = 2
 disabled = true
 text = "Show visited cells"
 
-[node name="Button5" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+[node name="Button5" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=750310432]
 visible = false
 layout_mode = 2
 text = "Stop"
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1522196096]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=143643639]
 layout_mode = 2
 text = "Debug: "
 
-[node name="wall1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="wall1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1450952795]
 layout_mode = 2
 text = "Wall North"
 
-[node name="wall2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="wall2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1343878527]
 layout_mode = 2
 text = "Wall South"
 
-[node name="wall3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="wall3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1049582828]
 layout_mode = 2
 text = "Wall East"
 
-[node name="wall4" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="wall4" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=475898505]
 layout_mode = 2
 text = "Wall West"
 
-[node name="walls" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="walls" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1869224165]
 layout_mode = 2
 text = "All Walls"
 
-[node name="SubViewportContainer" parent="MarginContainer/VBoxContainer" instance=ExtResource("2_76rw7")]
+[node name="SubViewportContainer" parent="MarginContainer/VBoxContainer" unique_id=273999398 instance=ExtResource("2_76rw7")]
 layout_mode = 2
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]
